@@ -11,6 +11,7 @@
 		"lint": "markuplint \"./src/**/*.astro\""
 	},
 	"dependencies": {
+		"@fontsource-variable/material-symbols-outlined": "^5.2.28",
 		"@splidejs/splide": "^4.1.4",
 		"gsap": "^3.12.5",
 		"simple-scroll-trigger": "^3.0.1",
