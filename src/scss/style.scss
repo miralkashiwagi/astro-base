@@ -1,9 +1,24 @@
-@use "abstracts/index" as abstracts;
+@use 'sass:meta';
+@use 'abstracts/index';
 
-@use "base/index" as base;
-@use "components/index" as components;
+@layer base,components,features,pages,utilities;
 
-@use "features/index" as features;
-@use "pages/index" as pages;
+@layer base {
+  @include meta.load-css('base/index');
+}
 
-@use "utilities/index" as utilities;
+@layer components {
+  @include meta.load-css('components/index');
+}
+
+@layer features {
+  @include meta.load-css('features/index');
+}
+
+@layer pages {
+  @include meta.load-css('pages/index');
+}
+
+@layer utilities {
+  @include meta.load-css('utilities/index');
+}
